@@ -1,21 +1,42 @@
 # Fleet Tracking
 
-Rastreamento de frotas e entregas em tempo real, foco em volume de dados, mensageria e observabilidade.
+Real-time tracking of vehicles and deliveries, focused on data volume, messaging and observability.
 
-## Problema
+> **Status:** planning. Nothing is implemented yet; this README describes the intended design.
 
-Receber a posição de muitos veículos ao mesmo tempo e mostrar tudo ao vivo, sem travar a tela nem perder dados em picos de carga.
+## Problem
 
-## Escopo planejado
+Many vehicles report their position at the same time, and operators need to see all of them live. The screen must stay responsive and no data should be lost when traffic spikes.
 
-- **Front-end:** mapa ao vivo, histórico de rotas e alertas
-- **Back-end:** ingestão de telemetria, filas, processamento assíncrono e envio em tempo real
-- **Infra:** escala horizontal, testes de carga, métricas, logs e tracing
+## Engineering challenges
+
+- **Ingestion:** absorb bursts without losing or duplicating positions
+- **Ordering:** handle events that arrive late or out of order
+- **Live rendering:** update many markers on a map without freezing the browser
+- **Observability:** follow a single position from the vehicle to the screen
+
+## Planned scope
+
+- **Front end:** live map, route history and alerts
+- **Back end:** telemetry ingestion, queues, asynchronous processing, real-time updates
+- **Infrastructure:** horizontal scaling, load tests, metrics, logs and tracing
+
+**Out of scope:** physical tracking devices and route optimization. A simulator will generate the vehicle data.
 
 ## Stack
 
-A definir.
+| Area | Choice |
+|---|---|
+| Front end | React, TypeScript |
+| Back end | To be decided |
+| Database | To be decided |
+| Infrastructure | To be decided |
 
-## Status
+## Roadmap
 
-Em planejamento.
+- [ ] Requirements, load targets, architecture and first decision records
+- [ ] Vehicle simulator
+- [ ] Ingestion and processing pipeline
+- [ ] Live map
+- [ ] Route history and alerts
+- [ ] Load tests with published results
