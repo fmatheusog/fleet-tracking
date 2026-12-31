@@ -1,5 +1,7 @@
 # Fleet Tracking
 
+**English** | [Português](README.pt-BR.md)
+
 Real-time tracking of vehicles and deliveries, focused on data volume, messaging and observability.
 
 > **Status:** planning. Nothing is implemented yet; this README describes the intended design.
