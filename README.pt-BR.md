@@ -21,7 +21,7 @@ Muitos veículos informam sua posição ao mesmo tempo, e os operadores precisam
 
 - **Front-end:** mapa ao vivo, histórico de rotas e alertas
 - **Back-end:** ingestão de telemetria, filas, processamento assíncrono, atualizações em tempo real
-- **Infraestrutura:** escala horizontal, testes de carga, métricas, logs e tracing
+- **Infraestrutura:** consumidores de mensagens em paralelo, testes de carga, métricas, logs e tracing
 
 **Fora do escopo:** rastreadores físicos e otimização de rotas. Um simulador vai gerar os dados dos veículos.
 
@@ -31,8 +31,9 @@ Muitos veículos informam sua posição ao mesmo tempo, e os operadores precisam
 |---|---|
 | Front-end | React, TypeScript |
 | Back-end | A definir |
-| Banco de dados | A definir |
-| Infraestrutura | A definir |
+| Banco de dados | PostgreSQL |
+| Mensageria | RabbitMQ |
+| Infraestrutura | Docker Compose em uma única VPS, provisionada com Ansible |
 
 ## Roadmap
 

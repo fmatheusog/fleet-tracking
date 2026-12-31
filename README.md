@@ -21,7 +21,7 @@ Many vehicles report their position at the same time, and operators need to see 
 
 - **Front end:** live map, route history and alerts
 - **Back end:** telemetry ingestion, queues, asynchronous processing, real-time updates
-- **Infrastructure:** horizontal scaling, load tests, metrics, logs and tracing
+- **Infrastructure:** parallel message consumers, load tests, metrics, logs and tracing
 
 **Out of scope:** physical tracking devices and route optimization. A simulator will generate the vehicle data.
 
@@ -31,8 +31,9 @@ Many vehicles report their position at the same time, and operators need to see 
 |---|---|
 | Front end | React, TypeScript |
 | Back end | To be decided |
-| Database | To be decided |
-| Infrastructure | To be decided |
+| Database | PostgreSQL |
+| Messaging | RabbitMQ |
+| Infrastructure | Docker Compose on a single VPS, provisioned with Ansible |
 
 ## Roadmap
 
